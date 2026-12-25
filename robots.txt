@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://YOUR-SITE.pages.dev/sitemap.xml
+Sitemap: https://netpayindia.corebench-lab.workers.dev/sitemap.xml
