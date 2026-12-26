@@ -602,7 +602,44 @@
       border-radius: 4px;
       font-size: 0.74rem;
     }
-    footer { margin-top: 1.5rem; text-align: center; font-size: 0.8rem; color: var(--muted); }
+    footer {
+      margin-top: 1.65rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .footer-meta {
+      margin-top: 0.25rem;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.25rem 0.55rem;
+    }
+    footer strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+    footer a {
+      color: var(--text);
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 1px dotted var(--muted);
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+    footer a:hover,
+    footer a:focus-visible {
+      color: var(--primary);
+      border-bottom-color: var(--primary);
+      outline: none;
+    }
+    .footer-sep {
+      opacity: 0.55;
+      user-select: none;
+    }
 
     @media (prefers-reduced-motion: reduce) {
       .bg-canvas, .bg-grid, .orb, .float-item, .bot-float, .bot-blink, .bot-arm, .calc-gear {
@@ -869,7 +906,15 @@
       </p>
     </section>
 
-    <footer>NetPayIndia • Runs locally in your browser • No cookies, storage, or tracking</footer>
+    <footer>
+      <div>NetPayIndia &bull; Runs locally in your browser &bull; No cookies, storage, or tracking</div>
+      <div class="footer-meta">
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <span>&copy; 2026 NetPayIndia</span>
+        <span>Built by <strong>Harshal Srivastava</strong></span>
+        <span class="footer-sep" aria-hidden="true">|</span>
+      </div>
+    </footer>
   </div>
 
   <script>
