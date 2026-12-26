@@ -21,8 +21,8 @@ A fast, privacy-first, client-side **In-Hand Salary & Income Tax Calculator** fo
 
 - Runs entirely in the browser using pure HTML5, CSS3, and vanilla JavaScript
 - No backend server, no cookies, no `localStorage`, and no external scripts, fonts, or analytics trackers (1 network request on page load)
-- Deployed on **Cloudflare Workers** static assets with hardened HTTP headers via `_headers`:
-  - Strict `Content-Security-Policy` (`default-src 'none'`, `connect-src 'none'`, `form-action 'none'`, `base-uri 'none'`, `frame-ancestors 'none'`)
+- - Deployed on **Cloudflare Workers** static assets with hardened HTTP headers via `_headers`:
+  - Strict `Content-Security-Policy` (`default-src 'none'`, `connect-src 'none'`, `form-action 'none'`, `base-uri 'none'`, `frame-ancestors 'none'`, with `'unsafe-inline'` for single-file CSS/JS)
   - `Strict-Transport-Security`, `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy: no-referrer`, and `Permissions-Policy`
 
 ## Project Structure
