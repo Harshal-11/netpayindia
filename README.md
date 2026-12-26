@@ -2,7 +2,7 @@
 
 A fast, privacy-first, client-side **In-Hand Salary & Income Tax Calculator** for India **FY 2026-27 (Tax Year 2026-27 / AY 2027-28)** built as a single HTML file with no backend and no tracking.
 
-**Live App:** https://netpayindia.corebench-lab.workers.dev/
+**Live App:** [NetPayIndia Website](https://netpayindia.corebench-lab.workers.dev/)
 
 ## Features
 
